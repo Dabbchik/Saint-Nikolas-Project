@@ -1,0 +1,193 @@
+h1{
+    font-family:Georgia, serif;
+    font-size:36px;
+    text-align: center;
+    background:linear-gradient(to right, #ff4500, #ff4500, #ffcc00);
+    border:5px double #ffcc00;
+    border-radius:15px;
+    padding:15px;
+    margin:20px auto;
+    width:80%;
+    text-shadow:2px 2px 4px rgba(0, 0, 0, 0.5);
+    box-shadow:0px 4px 8px rgba(0, 0, 0, 0.2);
+    position:relative;
+    overflow: hidden;
+    color: white;
+}
+h1::before{
+    content:"🎁";
+    font-size:36px;
+    position: absolute;
+    top:10px;
+    left:15px;
+    animation: spin 3s linear infinite reverse;
+}
+h1::after{
+    content:"🎄";
+    font-size:36px;
+    position: absolute;
+    top:10px;
+    left:1200px;
+    animation: spin 3s linear infinite reverse;
+}
+@keyframes spin{
+    0%{
+        transform:rotate(0deg);
+    }
+    100%{
+        transform:rotate(360deg);
+    }
+}
+nav ul{
+    list-style-type:none;
+    margin:0;
+    padding:0;
+    text-align: center;
+    background:linear-gradient(to right, #86c5da, #a3d6f3);
+    padding:10px;
+    border-radius:10px;
+    box-shadow:0px 4px 8px rgba(0, 0, 0, 0.2);
+}
+nav ul li a{
+    text-decoration:none;
+    font-size:18px;
+    font-weight: bold;
+    color:#3b5998;
+    padding:10px 20px;
+    border-radius:5px;
+    transition: all 0.3s ease;
+
+}
+nav ul li a:hover{
+    background-color:#ffcc00;
+    color:#ffffff;
+    box-shadow:0px 2px 6px rgba(0, 0, 0, 0.3);
+    transform:scale(1.1);
+}
+nav ul li a:active{
+    background-color:#ffa500;
+    box-shadow:0px 2px 6px rgba(0, 0, 0, 0.3);
+}
+li{
+    display: inline;
+}
+h2{
+    font-family:Verdana, sans-serif;
+    font-size:24px;
+    color:#3b5998;
+    text-align: center;
+    background:linear-gradient(to right, #86c5da, #a3d6f3);
+    border:3px solid #3b5998;
+    border-radius:10px;
+    box-shadow:2px 2px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+    
+}
+h2::before{
+    content:"⭐";
+    color: #ffcc00;
+    font-size:28px;
+    position: absolute;
+    left:-10px;
+    top:-5px;
+}
+h2::after{
+    content:"⭐";
+    color: #ffcc00;
+    font-size:28px;
+    position: absolute;
+    right:-10px;
+    top:-5px;
+}
+.text{
+    width:400px;
+}
+h3{
+    font-family:Verdana, sans-serif;
+    font-size:24px;
+    color:#3b5998;
+    text-align: center;
+    background:linear-gradient(to right, #86c5da, #a3d6f3);
+    border:3px solid #3b5998;
+    border-radius:10px;
+    box-shadow:2px 2px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+    
+}
+h3::before{
+    content:"⭐";
+    color: #ffcc00;
+    font-size:28px;
+    position: absolute;
+    left:-10px;
+    top:-5px;
+}
+h3::after{
+    content:"⭐";
+    color: #ffcc00;
+    font-size:28px;
+    position: absolute;
+    right:-10px;
+    top:-5px;
+}
+.text1{
+    width:400px;
+    text-align: center;
+    position: absolute ;
+    left:580px;
+    top:160px;
+}
+h4{
+    font-family:Verdana, sans-serif;
+    font-size:24px;
+    color:#3b5998;
+    text-align: center;
+    background:linear-gradient(to right, #86c5da, #a3d6f3);
+    border:3px solid #3b5998;
+    border-radius:10px;
+    box-shadow:2px 2px 8px rgba(0, 0, 0, 0.2);
+    position: relative;
+    
+}
+h4::before{
+    content:"⭐";
+    color: #ffcc00;
+    font-size:28px;
+    position: absolute;
+    left:-10px;
+    top:-5px;
+}
+h4::after{
+    content:"⭐";
+    color: #ffcc00;
+    font-size:28px;
+    position: absolute;
+    right:-10px;
+    top:-5px;
+}
+.text2{
+    float:right;
+    width:400px;
+    margin-top:-350px;
+}
+.text3{
+    width:300px;
+    height:190px;
+}
+.text4{
+    background:blue;
+    width:100%;
+    height:100px;
+    margin-top:50px;
+}
+.text5{
+    text-align: center;
+    color:white;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    margin: 0;
+    padding: 0;
+  }
+  
